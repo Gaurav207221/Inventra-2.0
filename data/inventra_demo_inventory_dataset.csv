@@ -1,0 +1,21 @@
+sku,name,barcode,category,description,unit,cost_price,selling_price,min_stock,max_stock,current_stock
+BEV-001,Coca-Cola 2L,8901030000011,Soft Drinks,Beverage,bottle,28,40,8,120,6
+BEV-002,Pepsi 2L,8901030000012,Soft Drinks,Beverage,bottle,27,39,10,100,2
+BEV-003,Mineral Water 1L,8901030000013,Water,Beverage,bottle,8,15,20,200,0
+BEV-004,Orange Juice 1L,8901030000014,Juices,Beverage,bottle,45,65,10,80,14
+BEV-005,Energy Drink 250ml,8901030000015,Energy Drinks,Beverage,can,35,55,12,90,35
+SNK-001,Potato Chips 50g,8901030000021,Chips,Snacks,packet,10,20,15,150,9
+SNK-002,Chocolate Bar 40g,8901030000022,Chocolate,Snacks,bar,18,30,10,100,44
+SNK-003,Salted Peanuts 100g,8901030000023,Nuts,Snacks,packet,22,35,10,100,18
+SNK-004,Cream Biscuits 100g,8901030000024,Biscuits,Snacks,packet,12,20,20,180,5
+SNK-005,Instant Noodles,8901030000025,Noodles,Snacks,pack,14,25,12,120,80
+GRC-001,Rice 5kg,8901030000031,Grains,Grocery,bag,210,260,10,70,16
+GRC-002,Wheat Flour 5kg,8901030000032,Flour,Grocery,bag,185,230,10,70,7
+GRC-003,Cooking Oil 1L,8901030000033,Oil,Grocery,bottle,110,145,15,100,21
+GRC-004,Sugar 1kg,8901030000034,Sugar,Grocery,bag,38,48,12,90,12
+GRC-005,Tea 250g,8901030000035,Tea,Grocery,pack,95,130,10,80,62
+HOM-001,Dishwashing Liquid 500ml,8901030000041,Cleaning,Household,bottle,55,79,8,60,4
+HOM-002,Laundry Detergent 1kg,8901030000042,Cleaning,Household,pack,85,115,10,70,23
+HOM-003,Paper Towels,8901030000043,Paper Goods,Household,pack,40,60,8,50,58
+PER-001,Shampoo 180ml,8901030000051,Hair Care,Personal Care,bottle,75,105,10,60,10
+PER-002,Toothpaste 150g,8901030000052,Oral Care,Personal Care,tube,48,69,12,80,0

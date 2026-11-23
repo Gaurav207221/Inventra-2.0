@@ -1,0 +1,51 @@
+﻿sku,name,barcode,description,category,unit,cost_price,selling_price,min_stock,max_stock,preferred_supplier_code,current_stock,is_active
+BEV-001,Packaged Drinking Water 1L,8900000000012,Synthetic demo retail product: Packaged Drinking Water 1L.,Beverages,bottle,8.00,12.00,20,120,SUP-001,33,true
+BEV-002,Packaged Drinking Water 500ml,8900000000029,Synthetic demo retail product: Packaged Drinking Water 500ml.,Beverages,bottle,5.00,8.00,24,150,SUP-001,59,true
+BEV-003,Cola Soft Drink 750ml,8900000000036,Synthetic demo retail product: Cola Soft Drink 750ml.,Beverages,bottle,28.00,40.00,12,90,SUP-002,87,true
+BEV-004,Orange Soft Drink 750ml,8900000000043,Synthetic demo retail product: Orange Soft Drink 750ml.,Beverages,bottle,27.00,38.00,12,90,SUP-002,78,true
+BEV-005,Mango Drink 1L,8900000000050,Synthetic demo retail product: Mango Drink 1L.,Beverages,bottle,42.00,60.00,10,75,SUP-002,47,true
+BEV-006,Lemon Soda 300ml,8900000000067,Synthetic demo retail product: Lemon Soda 300ml.,Beverages,bottle,18.00,25.00,12,90,SUP-002,33,true
+BEV-007,Instant Coffee 100g,8900000000074,Synthetic demo retail product: Instant Coffee 100g.,Beverages,pack,95.00,135.00,8,55,SUP-003,46,true
+BEV-008,Tea Powder 250g,8900000000081,Synthetic demo retail product: Tea Powder 250g.,Beverages,pack,92.00,125.00,10,65,SUP-003,16,true
+SNK-001,Potato Chips Classic 50g,8900000000098,Synthetic demo retail product: Potato Chips Classic 50g.,Snacks,pack,14.00,20.00,15,100,SUP-003,76,true
+SNK-002,Potato Chips Masala 50g,8900000000104,Synthetic demo retail product: Potato Chips Masala 50g.,Snacks,pack,14.00,20.00,15,100,SUP-003,50,true
+SNK-003,Cream Biscuits 100g,8900000000111,Synthetic demo retail product: Cream Biscuits 100g.,Snacks,pack,18.00,25.00,15,110,SUP-008,75,true
+SNK-004,Chocolate Bar 40g,8900000000128,Synthetic demo retail product: Chocolate Bar 40g.,Snacks,piece,18.00,25.00,12,90,SUP-008,36,true
+SNK-005,Salted Peanuts 100g,8900000000135,Synthetic demo retail product: Salted Peanuts 100g.,Snacks,pack,30.00,42.00,10,70,SUP-003,16,true
+SNK-006,Banana Chips 150g,8900000000142,Synthetic demo retail product: Banana Chips 150g.,Snacks,pack,38.00,55.00,8,60,SUP-003,41,true
+SNK-007,Instant Noodles 70g,8900000000159,Synthetic demo retail product: Instant Noodles 70g.,Snacks,pack,11.00,15.00,20,140,SUP-003,131,true
+GRC-001,Wheat Flour 5kg,8900000000166,Synthetic demo retail product: Wheat Flour 5kg.,Grocery & Staples,bag,175.00,210.00,8,60,SUP-004,54,true
+GRC-002,Basmati Rice 5kg,8900000000173,Synthetic demo retail product: Basmati Rice 5kg.,Grocery & Staples,bag,390.00,465.00,6,45,SUP-004,35,true
+GRC-003,Toor Dal 1kg,8900000000180,Synthetic demo retail product: Toor Dal 1kg.,Grocery & Staples,pack,118.00,145.00,8,55,SUP-004,49,true
+GRC-004,Sugar 1kg,8900000000197,Synthetic demo retail product: Sugar 1kg.,Grocery & Staples,pack,42.00,50.00,12,80,SUP-004,65,true
+GRC-005,Salt 1kg,8900000000203,Synthetic demo retail product: Salt 1kg.,Grocery & Staples,pack,16.00,22.00,15,100,SUP-004,70,true
+GRC-006,Sunflower Oil 1L,8900000000210,Synthetic demo retail product: Sunflower Oil 1L.,Grocery & Staples,bottle,112.00,135.00,10,70,SUP-004,59,true
+GRC-007,Poha 500g,8900000000227,Synthetic demo retail product: Poha 500g.,Grocery & Staples,pack,28.00,38.00,10,75,SUP-004,32,true
+GRC-008,Besan 500g,8900000000234,Synthetic demo retail product: Besan 500g.,Grocery & Staples,pack,42.00,55.00,8,60,SUP-004,29,true
+DAI-001,Toned Milk 1L,8900000000241,Synthetic demo retail product: Toned Milk 1L.,Dairy Products,packet,48.00,56.00,20,130,SUP-005,55,true
+DAI-002,Curd 400g,8900000000258,Synthetic demo retail product: Curd 400g.,Dairy Products,cup,32.00,40.00,12,80,SUP-005,75,true
+DAI-003,Butter 100g,8900000000265,Synthetic demo retail product: Butter 100g.,Dairy Products,pack,48.00,58.00,8,50,SUP-005,24,true
+DAI-004,Cheese Slices 200g,8900000000272,Synthetic demo retail product: Cheese Slices 200g.,Dairy Products,pack,92.00,115.00,6,40,SUP-005,35,true
+DAI-005,Paneer 200g,8900000000289,Synthetic demo retail product: Paneer 200g.,Dairy Products,pack,72.00,90.00,8,45,SUP-005,45,true
+DAI-006,Flavoured Yogurt 100g,8900000000296,Synthetic demo retail product: Flavoured Yogurt 100g.,Dairy Products,cup,18.00,25.00,10,70,SUP-005,48,true
+PER-001,Bathing Soap 100g,8900000000302,Synthetic demo retail product: Bathing Soap 100g.,Personal Care,piece,28.00,38.00,12,90,SUP-006,89,true
+PER-002,Shampoo 180ml,8900000000319,Synthetic demo retail product: Shampoo 180ml.,Personal Care,bottle,92.00,120.00,8,55,SUP-006,28,true
+PER-003,Toothpaste 150g,8900000000326,Synthetic demo retail product: Toothpaste 150g.,Personal Care,tube,68.00,85.00,10,65,SUP-006,38,true
+PER-004,Toothbrush Medium,8900000000333,Synthetic demo retail product: Toothbrush Medium.,Personal Care,piece,22.00,30.00,10,70,SUP-006,69,true
+PER-005,Hair Oil 200ml,8900000000340,Synthetic demo retail product: Hair Oil 200ml.,Personal Care,bottle,78.00,99.00,8,55,SUP-006,27,true
+PER-006,Handwash Refill 200ml,8900000000357,Synthetic demo retail product: Handwash Refill 200ml.,Personal Care,pack,42.00,55.00,8,55,SUP-006,40,true
+HOM-001,Dishwash Liquid 500ml,8900000000364,Synthetic demo retail product: Dishwash Liquid 500ml.,Household & Cleaning,bottle,72.00,95.00,8,55,SUP-007,45,true
+HOM-002,Laundry Detergent 1kg,8900000000371,Synthetic demo retail product: Laundry Detergent 1kg.,Household & Cleaning,pack,88.00,110.00,10,70,SUP-007,33,true
+HOM-003,Floor Cleaner 1L,8900000000388,Synthetic demo retail product: Floor Cleaner 1L.,Household & Cleaning,bottle,92.00,120.00,8,50,SUP-007,22,true
+HOM-004,Toilet Cleaner 500ml,8900000000395,Synthetic demo retail product: Toilet Cleaner 500ml.,Household & Cleaning,bottle,68.00,89.00,8,50,SUP-007,26,true
+HOM-005,Garbage Bags 30pcs,8900000000401,Synthetic demo retail product: Garbage Bags 30pcs.,Household & Cleaning,pack,48.00,65.00,8,55,SUP-007,51,true
+HOM-006,Paper Towels 2-roll,8900000000418,Synthetic demo retail product: Paper Towels 2-roll.,Household & Cleaning,pack,58.00,75.00,8,50,SUP-007,37,true
+BAK-001,White Bread 400g,8900000000425,Synthetic demo retail product: White Bread 400g.,Bakery,loaf,28.00,35.00,12,75,SUP-008,69,true
+BAK-002,Brown Bread 400g,8900000000432,Synthetic demo retail product: Brown Bread 400g.,Bakery,loaf,34.00,42.00,8,50,SUP-008,26,true
+BAK-003,Pav 6pcs,8900000000449,Synthetic demo retail product: Pav 6pcs.,Bakery,pack,24.00,30.00,10,65,SUP-008,44,true
+BAK-004,Rusk 200g,8900000000456,Synthetic demo retail product: Rusk 200g.,Bakery,pack,38.00,48.00,8,55,SUP-008,41,true
+BAK-005,Muffin 2pcs,8900000000463,Synthetic demo retail product: Muffin 2pcs.,Bakery,pack,42.00,55.00,6,40,SUP-008,35,true
+FRZ-001,Frozen Green Peas 500g,8900000000470,Synthetic demo retail product: Frozen Green Peas 500g.,Frozen Foods,pack,68.00,85.00,6,40,SUP-008,35,true
+FRZ-002,Frozen French Fries 500g,8900000000487,Synthetic demo retail product: Frozen French Fries 500g.,Frozen Foods,pack,105.00,135.00,6,40,SUP-008,19,true
+FRZ-003,Frozen Sweet Corn 500g,8900000000494,Synthetic demo retail product: Frozen Sweet Corn 500g.,Frozen Foods,pack,62.00,79.00,6,40,SUP-008,34,true
+FRZ-004,Vanilla Ice Cream 500ml,8900000000500,Synthetic demo retail product: Vanilla Ice Cream 500ml.,Frozen Foods,tub,105.00,135.00,6,40,SUP-008,17,true

@@ -1,0 +1,9 @@
+﻿supplier_code,name,contact_person,email,phone,address,tax_id,is_active
+SUP-001,FreshFlow Distributors,Aarav Kulkarni,orders@freshflow.example,9876501001,Pune,27DEMO00001A1Z1,true
+SUP-002,Western Beverages Co.,Neha Patil,sales@westernbev.example,9876501002,Mumbai,27DEMO00002A1Z2,true
+SUP-003,DailyNeeds Wholesale,Rohan Shah,supply@dailyneeds.example,9876501003,Nashik,27DEMO00003A1Z3,true
+SUP-004,Prime Pantry Suppliers,Meera Joshi,orders@primepantry.example,9876501004,Kolhapur,27DEMO00004A1Z4,true
+SUP-005,DairyVale Foods,Ishaan Deshmukh,sales@dairyvale.example,9876501005,Satara,27DEMO00005A1Z5,true
+SUP-006,CarePlus Distributors,Ananya More,trade@careplus.example,9876501006,Pune,27DEMO00006A1Z6,true
+SUP-007,HomeBright Traders,Kabir Nair,orders@homebright.example,9876501007,Thane,27DEMO00007A1Z7,true
+SUP-008,Bake & Freeze Supply,Sara Khan,supply@bakefreeze.example,9876501008,Mumbai,27DEMO00008A1Z8,true

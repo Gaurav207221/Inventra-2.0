@@ -1,0 +1,38 @@
+{
+  "dataset_name": "Inventra Retail Dataset 2.0",
+  "dataset_type": "synthetic_demo_data",
+  "random_seed": 20261114,
+  "generated_at": "2026-11-14T21:28:27",
+  "organization_id_expected": 1,
+  "period_start": "2023-11-14",
+  "period_end": "2026-11-13",
+  "target_invoices": 6000,
+  "actual_invoices": 6000,
+  "actual_sale_items": 17833,
+  "products": 50,
+  "suppliers": 8,
+  "categories": {
+    "Beverages": 8,
+    "Snacks": 7,
+    "Grocery & Staples": 8,
+    "Dairy Products": 6,
+    "Personal Care": 6,
+    "Household & Cleaning": 6,
+    "Bakery": 5,
+    "Frozen Foods": 4
+  },
+  "invoice_line_distribution": {
+    "1": 306,
+    "2": 1687,
+    "3": 2303,
+    "4": 1276,
+    "5": 428
+  },
+  "inventory_policy": "Current stock is independently generated. Historical sales must not alter inventory.",
+  "sales_policy": "Synthetic completed transactions. Historical prices may differ from current prices.",
+  "files": [
+    "products.csv",
+    "suppliers.csv",
+    "historical_sales.csv"
+  ]
+}
