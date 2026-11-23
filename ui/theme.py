@@ -90,7 +90,78 @@ h1, h2, h3 { font-family: 'Manrope', 'DM Sans', sans-serif; color: #123867; lett
 h1 { font-size: 2.05rem !important; font-weight: 650 !important; }
 h2 { font-size: 1.48rem !important; font-weight: 650 !important; }
 h3 { font-size: 1.1rem !important; font-weight: 650 !important; }
-p, label, .stCaption { color: #6e86a8; }
+/* Main content: readable text contrast */
+.stApp,
+[data-testid="stAppViewContainer"] {
+    color: #173b69;
+}
+
+[data-testid="stMain"] p,
+[data-testid="stMain"] label,
+[data-testid="stMain"] li,
+[data-testid="stMain"] span {
+    color: #29476b;
+}
+
+[data-testid="stMain"] [data-testid="stCaptionContainer"],
+[data-testid="stMain"] [data-testid="stCaptionContainer"] p {
+    color: #526b8b !important;
+}
+
+/* Page subtitles and supporting text */
+.inv-page-subtitle {
+    color: #526b8b;
+}
+
+/* Suggested questions and secondary buttons */
+button[kind="secondary"] {
+    color: #173b69 !important;
+    background: #ffffff !important;
+    border: 1px solid #9ab0cf !important;
+    font-weight: 600 !important;
+}
+
+button[kind="secondary"]:hover {
+    color: #ffffff !important;
+    background: #2463c5 !important;
+}
+
+/* AI Copilot chat messages */
+[data-testid="stChatMessage"] {
+    background: #ffffff;
+    border: 1px solid #d9e4f2;
+    border-radius: 8px;
+    color: #173b69 !important;
+}
+
+[data-testid="stChatMessage"] p,
+[data-testid="stChatMessage"] li,
+[data-testid="stChatMessage"] span {
+    color: #173b69 !important;
+}
+
+/* AI Copilot chat input */
+[data-testid="stChatInput"] textarea {
+    color: #173b69 !important;
+    background: #ffffff !important;
+    caret-color: #2463c5;
+}
+
+[data-testid="stChatInput"] textarea::placeholder {
+    color: #647b99 !important;
+    opacity: 1;
+}
+
+/* Expander text */
+[data-testid="stExpander"] summary,
+[data-testid="stExpander"] summary p {
+    color: #29476b !important;
+}
+
+/* Metric labels */
+[data-testid="stMetricLabel"] {
+    color: #526b8b !important;
+}
 [data-testid="stMetric"] { background: #fff; border: 1px solid var(--inv-border); border-radius: 5px; padding: 1.1rem 1.2rem; box-shadow: 0 4px 14px rgba(25,65,120,.025); }
 [data-testid="stMetricLabel"] { color: #7d94b4; font-size: .72rem; letter-spacing: .13em; text-transform: uppercase; }
 [data-testid="stMetricValue"] { color: #173e70; font-family: 'Manrope', sans-serif; font-weight: 750; }
