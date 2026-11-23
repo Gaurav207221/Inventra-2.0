@@ -11,10 +11,14 @@ from sqlalchemy import func, select, inspect
 from sqlalchemy.exc import IntegrityError
 
 from database.connection import Base, engine, SessionLocal
+
+# Register all ORM models before importing individual models.
+import models
+models.register_models()
+
 from models.user import User
 from models.organization import Organization
 from models.audit_log import AuditLog
-
 ROLES = {"Admin", "Manager", "Staff"}
 SESSION_TIMEOUT_MINUTES = int(os.getenv("INVENTRA_SESSION_TIMEOUT_MINUTES", "30"))
 MAX_FAILED_ATTEMPTS = 5
